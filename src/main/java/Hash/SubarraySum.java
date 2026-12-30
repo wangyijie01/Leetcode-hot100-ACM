@@ -4,7 +4,7 @@ import java.io.*;
 
 /**
  * @Author: wangyijie
- * @Description: 和为k的子数组
+ * @Description: 560. 和为 K 的子数组
  */
 public class SubarraySum {
     public static void main(String[] args){
