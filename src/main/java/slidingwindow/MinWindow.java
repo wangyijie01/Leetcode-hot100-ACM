@@ -6,9 +6,9 @@ import java.util.Scanner;
 
 /**
  * @Author: wangyijie
- * @Description: 最小覆盖子串
- * a b ""
+ * @Description: 76. 最小覆盖子串
  *
+ * a b ""
  */
 public class MinWindow {
     public static void main(String[] args){
