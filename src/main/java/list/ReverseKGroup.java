@@ -3,7 +3,8 @@ package list;
 import java.util.Scanner;
 
 /**
- * k个一组的翻转链表
+ * @Author: wangyijie
+ * @Description: 25. K 个一组翻转链表
  */
 public class ReverseKGroup {
     public static class ListNode{
