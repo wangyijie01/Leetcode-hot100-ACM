@@ -2,7 +2,8 @@ package dp;
 import java.util.Scanner;
 
 /**
- *买卖股票的最佳时机II
+ * @Author: wangyijie
+ * @Description: 122. 买卖股票的最佳时机 II
  */
 public class MaxProfitII {
     public static void main(String[] args) {
