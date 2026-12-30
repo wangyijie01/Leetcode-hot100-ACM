@@ -2,6 +2,10 @@ package list;
 
 import java.util.Scanner;
 
+/**
+ * @Author: wangyijie
+ * @Description: 206. 反转链表
+ */
 public class ReverseList {
     public static class ListNode{
         int val;
