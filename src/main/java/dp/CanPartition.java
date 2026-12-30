@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 /**
  * @Author: wangyijie
- * @Description: 分割等和子集
+ * @Description: 416. 分割等和子集
  */
 public class CanPartition {
     public static void main(String[] args){
