@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 /**
  * @Author: wangyijie
- * @Description: 杨辉三角
+ * @Description: 118. 杨辉三角
  */
 public class Generate {
     public static void main(String[] args) {
