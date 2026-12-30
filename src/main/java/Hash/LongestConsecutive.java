@@ -3,7 +3,9 @@ package Hash;
 import java.util.*;
 
 /**
- * 128. 最长连续序列
+ * @Author: wangyijie
+ * @Description: 128. 最长连续序列
+ *
  * 输入：nums = [100,4,200,1,3,2]
  * 输出：4
  * 输入：nums = [0,3,7,2,5,8,4,6,0,1]
