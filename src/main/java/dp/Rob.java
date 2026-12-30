@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 /**
  * @Author: wangyijie
- * @Description: 打家劫舍
+ * @Description: 198. 打家劫舍
  */
 public class Rob {
     public static void main(String[] args){
