@@ -2,12 +2,12 @@ package Hash;
 import java.util.*;
 
 /**
- * 238.除自身以外数组的乘积
+ * @Author: wangyijie
+ * @Description: 238. 除自身以外数组的乘积
  *
  * 输入: nums = [1,2,3,4]
  * 输出: [24,12,8,6]
- *
- *输入: nums = [-1,1,0,-3,3]
+ * 输入: nums = [-1,1,0,-3,3]
  * 输出: [0,0,9,0,0]
  */
 public class ProductExceptSelf {
