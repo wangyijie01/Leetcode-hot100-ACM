@@ -3,8 +3,9 @@ package TwoPointers;
 import java.util.*;
 
 /**
- * @Author: wenhao
- * @Description:盛最多水的容器
+ * @Author: wangyijie
+ * @Description: 11. 盛最多水的容器
+ *
  * 1,8,6,2,5,4,8,3,7
  * 49
  */
