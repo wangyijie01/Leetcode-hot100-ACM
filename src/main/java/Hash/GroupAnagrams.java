@@ -2,7 +2,9 @@ package Hash;
 import java.util.*;
 
 /**
+ * @Author: wangyijie
  * @Description: 49. 字母异位词分组
+ *
  * 输入: strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
  * 输出: [["bat"],["nat","tan"],["ate","eat","tea"]]
  */
