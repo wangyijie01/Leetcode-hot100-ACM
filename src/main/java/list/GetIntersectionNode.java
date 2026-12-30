@@ -2,7 +2,8 @@ package list;
 import java.util.Scanner;
 
 /**
- * 相交链表
+ * @Author: wangyijie
+ * @Description: 160. 相交链表
  */
 public class GetIntersectionNode {
     public static class ListNode{
