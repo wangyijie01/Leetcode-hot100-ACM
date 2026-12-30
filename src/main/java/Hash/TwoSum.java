@@ -4,7 +4,7 @@ import java.io.*;
 
 /**
  * @Author: wangyijie
- * @Description: 两数之和
+ * @Description: 1. 两数之和
  */
 public class TwoSum {
     public static void main(String[] args) {
