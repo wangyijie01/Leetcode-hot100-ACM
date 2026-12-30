@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 /**
  * @Author: wangyijie
- * @Description: 完全平方数
+ * @Description: 279. 完全平方数
  */
 public class NumSquares {
     public static void main(String[] args){
