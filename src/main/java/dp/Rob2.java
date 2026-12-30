@@ -2,6 +2,10 @@ package dp;
 
 import java.util.Scanner;
 
+/**
+ * @Author: wangyijie
+ * @Description: 213. 打家劫舍 II
+ */
 public class Rob2 {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
